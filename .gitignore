@@ -1,0 +1,19 @@
+# Maven
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/bin/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# OS generated files
+Thumbs.db
+desktop.ini
